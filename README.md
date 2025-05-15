@@ -66,14 +66,14 @@
 ```bash
 git clone https://github.com/arshiyakhan-a11y/ads-diagnosis-chatbot.git
 cd ads-diagnosis-chatbot
-Install Dependencies
 
+2.** Install Dependencies**
 bash
 Copy
 Edit
 flutter pub get
-Run the App
 
+3.**Run the App**
 bash
 Copy
 Edit

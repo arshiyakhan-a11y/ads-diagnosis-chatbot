@@ -66,3 +66,44 @@
 ```bash
 git clone https://github.com/arshiyakhan-a11y/ads-diagnosis-chatbot.git
 cd ads-diagnosis-chatbot
+Install Dependencies
+
+bash
+Copy
+Edit
+flutter pub get
+Run the App
+
+bash
+Copy
+Edit
+flutter run
+Ensure you have a working emulator or connected device.
+
+📊 Evaluation Results
+Metric	Result
+Diagnostic Accuracy	85% overall
+Chatbot Response Time	~2 seconds
+User Feedback	60% rated as Very Helpful
+Load Testing	Scales to 100 concurrent users
+
+🔮 Future Enhancements
+🌐 Multilingual support (Urdu, Punjabi)
+
+📴 Offline mode for remote access
+
+🧠 Advanced mood prediction with AI
+
+🎮 Gamified wellness goals & tracking
+
+🤝 Real-world therapist integration
+
+🙋‍♀️ Author
+Arshiya Khan MSCS24009
+Asma Aslam MSCS24010
+laiba munirMSCS240014
+Information Technology University, Lahore
+GitHub
+
+📄 License
+This project is licensed under the MIT License. See the LICENSE file for details.

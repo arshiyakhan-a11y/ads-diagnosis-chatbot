@@ -1,0 +1,56 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.example.adschatbot"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId "com.example.adschatbot"
+        minSdkVersion 23  // Set the minimum SDK to 23
+        targetSdkVersion flutter.targetSdkVersion
+        versionCode flutter.versionCode
+        versionName flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            // TODO: Add your own signing config for the release build.
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    // Firebase BOM (Bill of Materials) - to manage versions of Firebase libraries
+    implementation platform('com.google.firebase:firebase-bom:33.13.0')
+
+    // Firebase Analytics (as an example)
+    implementation 'com.google.firebase:firebase-analytics'
+
+    // You can add more Firebase dependencies as needed:
+    // implementation 'com.google.firebase:firebase-auth'       // Authentication
+    // implementation 'com.google.firebase:firebase-firestore'  // Firestore
+    // implementation 'com.google.firebase:firebase-database'  // Realtime Database
+}
+
+apply plugin: 'com.google.gms.google-services' // Add this line at the bottom

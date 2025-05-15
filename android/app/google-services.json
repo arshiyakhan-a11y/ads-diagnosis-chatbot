@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700761596587",
+    "project_id": "aads-b07a0",
+    "storage_bucket": "aads-b07a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700761596587:android:d8a8018f7f305289664dee",
+        "android_client_info": {
+          "package_name": "com.example.adschatbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrk6Ho96hPVceX0YzlR1dS-Fu1VzikuCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

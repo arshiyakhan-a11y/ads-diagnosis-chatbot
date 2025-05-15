@@ -1,0 +1,90 @@
+name: chatbot
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.2
+  path_provider: ^2.0.3
+  shared_preferences: ^2.0.0
+  intl: ^0.19.0
+  intro_slider: ^3.0.5
+  flip_card: ^0.7.0
+  flutter_dotenv: ^5.1.0
+  http: ^1.2.1
+  animated_text_kit: ^4.2.2
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.4
+  dash_chat_2: ^0.0.5
+  chat_gpt_sdk: ^3.0.4
+  firebase_core: any
+  cloud_firestore: ^5.6.7
+  firebase_auth: ^5.5.3
+  firebase_storage: ^12.4.5
+  fluttertoast: ^8.2.2
+  font_awesome_flutter: ^10.6.0
+  webview_flutter: ^4.11.0
+  url_launcher: ^6.1.6
+  flutter_inappwebview: ^6.0.0
+  win32: ^5.5.0
+  youtube_player_flutter: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_inappwebview: ^6.1.5
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/splash.png
+    - assets/images/logo1.png
+    - assets/images/ASX.png
+    - assets/men.png
+    - assets/aaa.png
+    - assets/scch.png
+    - assets/images/aaw.png
+    - assets/images/za.jpg
+    - assets/images/aab.png
+    - assets/images/ax.png
+    - assets/images/as.png
+    - assets/sleep.png
+    - assets/grain.png
+    - assets/green.png
+    - assets/yogurt.png
+    - assets/seed.png
+    - assets/social.png
+    - assets/soc2.png
+    - assets/ex.png
+    - assets/exx.png
+    - assets/exxx.png
+    - assets/ber.png
+    - assets/cbt.png
+    - assets/grat.png
+    - assets/images/depressiont.png
+    - assets/ta1.png
+    - assets/cyc.png
+    - assets/Run.png
+    - assets/Yoga.png
+    - assets/med.png
+    - assets/body.png
+    - assets/watching.png
+    - assets/Writing.png
+    - assets/Reading.png
+    - assets/paint.png
+    - assets/park.png
+    - assets/mountain.png
+    - assets/forest.png
+    - assets/nd.png
+    - assets/doc.png
+    - assets/aa.png
+    - assets/ss.png
+    - assets/dd.png
+    - assets/blog.png
+analyzer:
+  enable-experiment:
+    - super-mixins

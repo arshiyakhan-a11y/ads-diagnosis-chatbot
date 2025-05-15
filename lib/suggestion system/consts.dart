@@ -1,0 +1,1 @@
+const OPENAI_API_KEY = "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";

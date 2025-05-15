@@ -67,7 +67,7 @@
 git clone https://github.com/arshiyakhan-a11y/ads-diagnosis-chatbot.git
 cd ads-diagnosis-chatbot
 
-2.** Install Dependencies**
+2.**Install Dependencies**
 bash
 Copy
 Edit

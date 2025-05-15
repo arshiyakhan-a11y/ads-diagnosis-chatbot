@@ -89,14 +89,10 @@ Load Testing	Scales to 100 concurrent users
 
 🔮 Future Enhancements
 🌐 Multilingual support (Urdu, Punjabi)
-
 📴 Offline mode for remote access
-
 🧠 Advanced mood prediction with AI
-
 🎮 Gamified wellness goals & tracking
 
-🤝 Real-world therapist integration
 
 🙋‍♀️ Author
 Arshiya Khan MSCS24009
@@ -107,3 +103,18 @@ GitHub
 
 📄 License
 This project is licensed under the MIT License. See the LICENSE file for details.
+![image](https://github.com/user-attachments/assets/2fd22463-c5d3-4d2a-a71d-fe05994199c2)
+![image](https://github.com/user-attachments/assets/03a07362-7bec-428a-9c92-8217de365f23)
+![image](https://github.com/user-attachments/assets/22a9c7ce-e344-4e5a-aecb-3323b8271011)
+![image](https://github.com/user-attachments/assets/ed909edb-103a-487e-a30e-129a97df0941)
+![image](https://github.com/user-attachments/assets/3d13870a-3aab-4747-952c-c89f1c448720)
+
+![workflow](https://github.com/user-attachments/assets/0651da81-3037-4d7c-95e9-dfe44b47acf8)
+![self asse](https://github.com/user-attachments/assets/55b7a692-c3e9-4c35-b34c-ed7fce506662)
+![Research methdology](https://github.com/user-attachments/assets/8d93ddd1-963d-4687-9cb9-e82f53fedd6e)
+![record](https://github.com/user-attachments/assets/991f6bf2-c96d-42a2-b309-dea37e04d59a)
+![md](https://github.com/user-attachments/assets/91588cc1-bd2b-4517-aedb-4c652eb89a6f)
+![dr cons](https://github.com/user-attachments/assets/e73f5723-496d-4671-bac5-6a1c76bb64c5)
+![dailytask](https://github.com/user-attachments/assets/2b7aef22-68f5-476c-8d1f-83a614476100)
+![blog](https://github.com/user-attachments/assets/4af2e869-22cb-4d52-93b5-50311b237308)
+

@@ -46,6 +46,17 @@
   - Users are advised to seek help if high-risk symptoms are detected
 
 ---
+## **Workflow Roadmap**
+![md](https://github.com/user-attachments/assets/7117578b-5757-41af-900b-93d951a9a51d)
+![workflow](https://github.com/user-attachments/assets/36437697-a9f2-40e0-a147-e73aaeec19c0)
+## **Interface**
+![Screenshot 2025-05-15 104132](https://github.com/user-attachments/assets/af0836bf-5e3f-4253-87cb-3753ce30d0c9)
+![Screenshot 2025-05-15 104153](https://github.com/user-attachments/assets/f375067c-7071-4899-a5db-5797020fe5c1)
+![self asse](https://github.com/user-attachments/assets/7233845a-292e-463b-b06b-fc4e757a687c)
+![record](https://github.com/user-attachments/assets/327b1eaf-34ad-422f-a6ba-1727df2a7039)
+![dailytask](https://github.com/user-attachments/assets/22d9bc44-74ef-4963-aa4e-feb8069c82e1)
+![blog](https://github.com/user-attachments/assets/deee017e-edc3-4706-9994-fdbfb3551981)
+![dr cons](https://github.com/user-attachments/assets/31009a32-9cda-4c21-b997-312336b7301e)
 
 ## 🛠️ Tech Stack
 
@@ -63,20 +74,14 @@
 ## 🚀 Getting Started
 
 1. **Clone the Repository**
-```bash
+```
 git clone https://github.com/arshiyakhan-a11y/ads-diagnosis-chatbot.git
 cd ads-diagnosis-chatbot
 
 2.**Install Dependencies**
-bash
-Copy
-Edit
 flutter pub get
 
 3.**Run the App**
-bash
-Copy
-Edit
 flutter run
 Ensure you have a working emulator or connected device.
 

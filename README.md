@@ -103,10 +103,7 @@ Load Testing	Scales to 100 concurrent users
 
 
 🙋‍♀️ Author
-Arshiya Khan MSCS24009
-Asma Aslam MSCS24010
-laiba munirMSCS240014
-Information Technology University, Lahore
+Arshiya Khan 
 GitHub
 
 📄 License

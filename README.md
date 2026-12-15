@@ -61,9 +61,9 @@ The system aims to promote mental health awareness, encourage self-reflection, a
 ### User Authentication
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b02241b4-7a73-4819-89b8-b4af90bfaa1d" width="280" alt="Firebase Signup">
+  <img src="https://github.com/user-attachments/assets/b02241b4-7a73-4819-89b8-b4af90bfaa1d" width="380" alt="Firebase Signup">
   &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/5ce3ae09-61fe-4d09-aad9-fc1def1d03c2" width="280" alt="Firebase Login">
+  <img src="https://github.com/user-attachments/assets/5ce3ae09-61fe-4d09-aad9-fc1def1d03c2" width="380" alt="Firebase Login">
 </p>
 
 ---
@@ -71,23 +71,25 @@ The system aims to promote mental health awareness, encourage self-reflection, a
 ## Application Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/af0836bf-5e3f-4253-87cb-3753ce30d0c9" width="250" alt="Application Interface">
-  &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/f375067c-7071-4899-a5db-5797020fe5c1" width="250" alt="Application Interface">
-  &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/7233845a-292e-463b-b06b-fc4e757a687c" width="250" alt="Self Assessment">
+  <img src="https://github.com/user-attachments/assets/af0836bf-5e3f-4253-87cb-3753ce30d0c9" width="340" alt="Application Home Screen">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/f375067c-7071-4899-a5db-5797020fe5c1" width="340" alt="Application Interface">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/327b1eaf-34ad-422f-a6ba-1727df2a7039" width="250" alt="Mood Recording">
-  &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/22d9bc44-74ef-4963-aa4e-feb8069c82e1" width="250" alt="Daily Wellness Activities">
-  &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/deee017e-edc3-4706-9994-fdbfb3551981" width="250" alt="Blog">
+  <img src="https://github.com/user-attachments/assets/7233845a-292e-463b-b06b-fc4e757a687c" width="340" alt="Mental Health Self Assessment">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/327b1eaf-34ad-422f-a6ba-1727df2a7039" width="340" alt="Mood Recording">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/31009a32-9cda-4c21-b997-312336b7301e" width="250" alt="Doctor Consultation">
+  <img src="https://github.com/user-attachments/assets/22d9bc44-74ef-4963-aa4e-feb8069c82e1" width="340" alt="Daily Wellness Tasks">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/deee017e-edc3-4706-9994-fdbfb3551981" width="340" alt="Mental Health Blog">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/31009a32-9cda-4c21-b997-312336b7301e" width="340" alt="Doctor Consultation">
 </p>
 
 ---
